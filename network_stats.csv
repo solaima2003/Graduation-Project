@@ -1,0 +1,10 @@
+stat,value
+total_vehicles,50
+total_steps,200
+total_v2v_links,5071
+avg_delay_ms,27.9
+excellent_count,7
+good_count,571
+fair_count,1993
+poor_count,4512
+algorithm,KD-Tree + Weighted Scoring
